@@ -2,101 +2,109 @@ body{
    background-color: rgba(255, 0, 204, 0.334);
 }
 
+/*navbar*/
 .navbar{
     background: transparent !important;
-    
 }
 
-.navbar-brand{
+/*h1 nav*/
+h1{
+    font-size: 2.40rem !important;
+    color: rgb(226, 43, 162) !important;
     font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    color: rgb(226, 43, 162);
-    font-size: 24px;
 }
 
-.carrito{
-    width: 30px;
-    height: 25px;
-   
-}
-.d-flex{
-   display: contents;
-   align-items: center;
-   gap: 10px;
+/*carrito*/
+#icono-carrito {
+  color: rgb(226, 43, 162);
+  font-size: 2.40rem;
+
 }
 
-#badge{
-    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    font-size: 30px;
-    text-align: center;
-    color: rgb(3, 3, 3);
+/*cero*/
+.badge{
+    background-color: transparent !important;
+    color: #0c0c0c !important;
+    padding: 0.10rem !important;
+    font-size: 2.40rem !important;
 }
 
-.Produto{
+/*anuncio*/
+.anuncio{
     box-shadow: 0px 0px 10px rgb(226, 43, 162);
-    width: 505px;
-    height: 200px;
+    width: 30rem;
+    height: 12rem;
     display: flex;
     justify-content: space-between;
     align-items: center;
     margin: 0 auto;
-    border-radius: 12px;
-    margin-top: 60px;
+    border-radius: 5rem;
+    margin-top: 2rem; 
+    gap: 1.05rem;
+}
+
+/*tiitulo anuncio*/
+h2{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(10, 10, 10);
+    margin: 0rem 5rem 0rem 0rem;
+}
+
+/*imagen anuncio*/
+.anuncio img{
+    width: 15rem;
+    height: 9.50rem;
+    margin: 0rem 0rem 0rem 4rem;
+}
+
+
+/*contenerodor de cards*/
+.container{
+    margin-top: 5rem;
+      
+}
+
+.row {
+    overflow-x: visible;     
+      
+}
+
+/*cards*/
+.card{
+    box-shadow: 1px 8px 12px #0c0c0c;
     
 }
 
-h1{
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    color: rgb(10, 10, 10);
-    margin: 0px 130px 0px 0px;
-}
-
-.Produto img{
-    width: 125px;
-    height: 115px;
-    margin: 0px 0px 0px 90px;
-}
-
-.cards{
-    display: flex;
-    margin-top: 100px;
-}
-
-.card{
-    margin: 0 auto;
-}
-
+/*imagenes cards*/
 .card img{
-    height: 150px ;
-    width: 221px;
-    margin: 0 auto;
+    height: 10rem;
 }
 
 .card-body{
     background-color: rgb(10, 10, 10);
-    height: 200px;
-    width: 221px;
-    margin-top: 1px;
-    border-radius: 0 0 8px 8px;
+    height: 12rem;
+    width: 13rem;
+    border-radius: 0rem 0rem 0.40rem 0.40rem;
+    
 }
 
 .card-title{
-    width: 221px;
-    font-size: 13px;
-    color: aliceblue;
+    font-size: 0.90rem;
+    color: rgb(226, 43, 162);
+    opacity: 0.50;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
 
 .card-text{
     color: aliceblue;
-    font-size: 12px;
-    text-align: justify;
-    margin-top: 17px;
+    font-size: 0.90rem;
+    opacity: 0.70;
+    
 }
 
 .botPr{
-    margin-top: 35px;
-
+    margin-bottom: 1rem;
 }
 
 .precio{
@@ -105,16 +113,82 @@ h1{
 
 
 .btn-agregar{
-    border-radius: 8px;
-    box-shadow: 0px 0px 5px rgb(226, 43, 162);
-    width: 100px;
-    height: 32px;
-    border: 0;
-    margin: 0px 0px 0px 12px;
-    color:  rgb(226, 43, 162);
+    border-radius: 0.50rem;
+    border: 0.1rem solid rgba(226, 43, 162, 0.207);
+    width: 6rem;
+    height: 2rem;
+    margin: 0rem 0rem 0rem 1rem;
+    color: #bab7b7c2;
     background-color: transparent;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    font-size: 16px;
+    font-size: 1.10rem;
 }
 
+.btn-agregar:hover{
+    cursor: pointer;
+    box-shadow: 0px 0px 10px rgb(226, 43, 162);
+}
 
+.cantainer{
+    background-color: rgba(219, 13, 154, 0.52);
+    width: 50rem;
+    margin: auto;
+    border-radius: 1rem;
+    margin-bottom: 4rem;
+    padding: 2rem
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 1rem;
+}
+
+#lista-carrito li{
+    background-color: rgba(255, 0, 204, 0.334);
+
+   
+}
+
+.btn-eliminar{
+    margin: 0rem 0rem 0rem 8rem;
+    border: none;
+    background-color: transparent;
+    color: rgb(59, 4, 40);
+    font-weight: bold;
+}
+
+#msg-vacio{
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.30rem;
+    color: #400303ca;
+}
+
+h3{
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #0c0c0c;
+    font-size: 2.10rem;
+    text-shadow: 1px 1px 5px rgb(59, 58, 59);
+
+}
+
+.totalC{
+    margin-top: 1rem;
+    margin-left: 1rem;
+    font-size: 1.20rem;
+}
+
+#btn-vaciar{
+    margin-left: 1rem;
+    font-size: 1.20rem;
+    background-color: transparent;
+    border-color: #0c0c0c;
+    color: #050505;
+    font-weight: bold;
+}
+#btn-vaciar:hover{
+    cursor: pointer;
+    box-shadow: 0px 0px 10px rgb(40, 1, 26);
+}
